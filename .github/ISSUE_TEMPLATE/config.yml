@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question / discussion
+    url: https://github.com/orgs/smashmate/discussions
+    about: Ask a question or start a discussion (not a bug or feature request)
+  - name: Security disclosure
+    url: mailto:security@smashmate.tr
+    about: Privately report a security vulnerability instead of filing a public issue
