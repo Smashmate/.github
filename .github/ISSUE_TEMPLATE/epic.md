@@ -2,7 +2,7 @@
 name: Epic
 about: A large body of work that groups multiple issues toward one outcome
 title: "epic: <short outcome-shaped description>"
-labels: ["epic", "needs-triage"]
+labels: ["epic"]
 assignees: []
 ---
 
